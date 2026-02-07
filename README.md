@@ -26,8 +26,8 @@ This project optimizes the production schedule for **10 different sheet metal pa
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/job-shop-scheduling-ga.git
-cd job-shop-scheduling-ga
+git clone https://github.com/BugraOzturk-ie/Optimized-Job-Shop-Scheduling-Using-Genetic-Algorithm.git
+cd Optimized-Job-Shop-Scheduling-Using-Genetic-Algorithm
 ```
 
 2. Install required packages:
@@ -40,13 +40,13 @@ pip install numpy pandas
 Run the main script:
 
 ```python
-python job_shop_scheduling_fixed.py
+python Optimized Job Shop Scheduling Using Genetic Algorithm.py
 ```
 
 Or use it as a module:
 
 ```python
-from job_shop_scheduling_fixed import habitat
+from Optimized Job Shop Scheduling Using Genetic Algorithm.py import habitat
 
 # Run with custom parameters
 champion = habitat(period=20, people=15)
